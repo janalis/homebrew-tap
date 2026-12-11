@@ -3,8 +3,8 @@
 class RedirectProxy < Formula
   desc "High performance HTTP redirect server with an administration backend"
   homepage "https://github.com/janalis/redirect-proxy"
-  url "https://github.com/janalis/redirect-proxy/releases/download/v0.8.2/redirect-proxy-0.8.2-erlang.tar.gz"
-  sha256 "44105ba45f858f6e84ac75483771ae04c4a0d410d7016e8877c0fb6aff94b644"
+  url "https://github.com/janalis/redirect-proxy/releases/download/v0.8.3/redirect-proxy-0.8.3-erlang.tar.gz"
+  sha256 "4c6dd955c55697e18e639503b4ccfd8aea2ea9ca979945fc58486608644b8849"
   license "MIT"
 
   depends_on "erlang"
