@@ -1,9 +1,9 @@
 class Porta < Formula
   desc "Terminal IDE for PHP projects"
   homepage "https://janalis.github.io/porta/"
-  url "https://github.com/janalis/porta/releases/download/v0.2.2/porta.phar"
-  version "0.2.2"
-  sha256 "00d37b3ea9e1ef67fafd4510a6579c8875cf3e6bac92cfda337c3aca24c47220"
+  url "https://github.com/janalis/porta/releases/download/v0.2.3/porta.phar"
+  version "0.2.3"
+  sha256 "124ef7bbdf7b88cca6db51bcec5bfc657328e2107a5922eaf5e6987b5cf1ea57"
   license "MIT"
 
   depends_on "php"
